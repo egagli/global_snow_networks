@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": "2026-12-05",
+    "generated": "2026-12-06",
     "source": "BC Data Catalogue \u2014 BC Ministry of Environment (BC OpenMaps WFS)",
     "client": "databc",
     "description": "All BC snow survey stations: ASWS (automated, daily SWE) and MSS (manual snow courses, periodic). Only ASWS stations appear in all_snow_stations.geojson.",
@@ -157,7 +157,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -312,7 +312,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -467,7 +467,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -622,7 +622,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -777,7 +777,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -932,7 +932,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1087,7 +1087,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1242,7 +1242,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1397,7 +1397,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1552,7 +1552,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1707,7 +1707,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -1862,7 +1862,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2017,7 +2017,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2172,7 +2172,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2327,7 +2327,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2482,7 +2482,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2637,7 +2637,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2792,7 +2792,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -2947,7 +2947,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3102,7 +3102,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3257,7 +3257,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3412,7 +3412,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3567,7 +3567,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3722,7 +3722,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -3877,7 +3877,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4032,7 +4032,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4187,7 +4187,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4342,7 +4342,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4497,7 +4497,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4652,7 +4652,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4807,7 +4807,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -4962,7 +4962,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5117,7 +5117,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5272,7 +5272,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5427,7 +5427,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5582,7 +5582,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5737,7 +5737,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -5892,7 +5892,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6047,7 +6047,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6202,7 +6202,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6357,7 +6357,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6512,7 +6512,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6667,7 +6667,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6822,7 +6822,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -6977,7 +6977,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7132,7 +7132,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7287,7 +7287,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7442,7 +7442,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7597,7 +7597,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7752,7 +7752,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -7907,7 +7907,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8062,7 +8062,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8217,7 +8217,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8372,7 +8372,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8527,7 +8527,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8682,7 +8682,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8837,7 +8837,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -8992,7 +8992,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9147,7 +9147,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9302,7 +9302,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9457,7 +9457,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9612,7 +9612,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9767,7 +9767,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -9922,7 +9922,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10077,7 +10077,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10232,7 +10232,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10387,7 +10387,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10542,7 +10542,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10697,7 +10697,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -10852,7 +10852,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11007,7 +11007,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11162,7 +11162,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11317,7 +11317,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11472,7 +11472,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11627,7 +11627,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11782,7 +11782,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -11937,7 +11937,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12092,7 +12092,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12247,7 +12247,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12402,7 +12402,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12557,7 +12557,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12712,7 +12712,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -12867,7 +12867,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13022,7 +13022,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13177,7 +13177,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13332,7 +13332,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13487,7 +13487,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13642,7 +13642,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13797,7 +13797,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -13952,7 +13952,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14107,7 +14107,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14262,7 +14262,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14417,7 +14417,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14572,7 +14572,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14727,7 +14727,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -14882,7 +14882,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15037,7 +15037,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15192,7 +15192,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15347,7 +15347,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15502,7 +15502,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15657,7 +15657,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15812,7 +15812,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -15967,7 +15967,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16122,7 +16122,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16277,7 +16277,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16432,7 +16432,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16587,7 +16587,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16742,7 +16742,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -16897,7 +16897,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17052,7 +17052,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17207,7 +17207,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17362,7 +17362,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17517,7 +17517,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17672,7 +17672,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17827,7 +17827,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -17982,7 +17982,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18137,7 +18137,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18292,7 +18292,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18447,7 +18447,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18602,7 +18602,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18757,7 +18757,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -18912,7 +18912,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19067,7 +19067,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19222,7 +19222,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19377,7 +19377,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19532,7 +19532,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19687,7 +19687,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19842,7 +19842,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -19997,7 +19997,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20152,7 +20152,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20307,7 +20307,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20462,7 +20462,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20617,7 +20617,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20772,7 +20772,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -20927,7 +20927,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21082,7 +21082,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21237,7 +21237,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21392,7 +21392,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21547,7 +21547,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21702,7 +21702,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -21857,7 +21857,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22012,7 +22012,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22167,7 +22167,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22322,7 +22322,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22477,7 +22477,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22632,7 +22632,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22787,7 +22787,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -22942,7 +22942,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23097,7 +23097,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23252,7 +23252,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23407,7 +23407,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23562,7 +23562,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23717,7 +23717,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -23872,7 +23872,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24027,7 +24027,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24182,7 +24182,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24337,7 +24337,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24492,7 +24492,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24647,7 +24647,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24802,7 +24802,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -24957,7 +24957,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25112,7 +25112,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25267,7 +25267,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25422,7 +25422,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25577,7 +25577,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25732,7 +25732,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -25887,7 +25887,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26042,7 +26042,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26197,7 +26197,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26352,7 +26352,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26507,7 +26507,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26662,7 +26662,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26817,7 +26817,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -26972,7 +26972,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27127,7 +27127,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27282,7 +27282,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27437,7 +27437,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27592,7 +27592,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27747,7 +27747,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -27902,7 +27902,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -28057,7 +28057,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -28212,7 +28212,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -28367,7 +28367,7 @@
         "daily_provenance": "native",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ASWS"
@@ -28456,7 +28456,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28545,7 +28545,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28634,7 +28634,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28723,7 +28723,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28812,7 +28812,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28901,7 +28901,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -28990,7 +28990,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29079,7 +29079,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29168,7 +29168,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29257,7 +29257,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29346,7 +29346,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29435,7 +29435,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29524,7 +29524,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29613,7 +29613,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29702,7 +29702,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29791,7 +29791,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29880,7 +29880,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -29969,7 +29969,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30058,7 +30058,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30147,7 +30147,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30236,7 +30236,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30325,7 +30325,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30414,7 +30414,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30503,7 +30503,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30592,7 +30592,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30681,7 +30681,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30770,7 +30770,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30859,7 +30859,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -30948,7 +30948,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31037,7 +31037,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31126,7 +31126,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31215,7 +31215,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31304,7 +31304,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31393,7 +31393,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31482,7 +31482,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31571,7 +31571,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31660,7 +31660,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31749,7 +31749,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31838,7 +31838,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -31927,7 +31927,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32016,7 +32016,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32105,7 +32105,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32194,7 +32194,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32283,7 +32283,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32372,7 +32372,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32461,7 +32461,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32550,7 +32550,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32639,7 +32639,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32728,7 +32728,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32817,7 +32817,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32906,7 +32906,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -32995,7 +32995,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33084,7 +33084,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33173,7 +33173,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33262,7 +33262,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33351,7 +33351,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33440,7 +33440,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33529,7 +33529,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33618,7 +33618,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33707,7 +33707,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33796,7 +33796,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33885,7 +33885,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -33974,7 +33974,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34063,7 +34063,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34152,7 +34152,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34241,7 +34241,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34330,7 +34330,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34419,7 +34419,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34508,7 +34508,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34597,7 +34597,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34686,7 +34686,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34775,7 +34775,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34864,7 +34864,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -34953,7 +34953,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35042,7 +35042,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35131,7 +35131,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35220,7 +35220,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35309,7 +35309,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35398,7 +35398,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35487,7 +35487,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35576,7 +35576,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35665,7 +35665,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35754,7 +35754,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35843,7 +35843,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -35932,7 +35932,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36021,7 +36021,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36110,7 +36110,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36199,7 +36199,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36288,7 +36288,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36377,7 +36377,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36466,7 +36466,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36555,7 +36555,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36644,7 +36644,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36733,7 +36733,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36822,7 +36822,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -36911,7 +36911,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37000,7 +37000,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37089,7 +37089,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37178,7 +37178,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37267,7 +37267,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37356,7 +37356,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37445,7 +37445,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37534,7 +37534,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37623,7 +37623,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37712,7 +37712,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37801,7 +37801,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37890,7 +37890,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -37979,7 +37979,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38068,7 +38068,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38157,7 +38157,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38246,7 +38246,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38335,7 +38335,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38424,7 +38424,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38513,7 +38513,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38602,7 +38602,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38691,7 +38691,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38780,7 +38780,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38869,7 +38869,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -38958,7 +38958,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39047,7 +39047,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39136,7 +39136,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39225,7 +39225,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39314,7 +39314,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39403,7 +39403,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39492,7 +39492,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39581,7 +39581,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39670,7 +39670,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39759,7 +39759,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39848,7 +39848,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -39937,7 +39937,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40026,7 +40026,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40115,7 +40115,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40204,7 +40204,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40293,7 +40293,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40382,7 +40382,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40471,7 +40471,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40560,7 +40560,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40649,7 +40649,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40738,7 +40738,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40827,7 +40827,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -40916,7 +40916,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41005,7 +41005,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41094,7 +41094,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41183,7 +41183,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41272,7 +41272,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41361,7 +41361,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41450,7 +41450,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41539,7 +41539,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41628,7 +41628,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41717,7 +41717,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41806,7 +41806,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41895,7 +41895,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -41984,7 +41984,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42073,7 +42073,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42162,7 +42162,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42251,7 +42251,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42340,7 +42340,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42429,7 +42429,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42518,7 +42518,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42607,7 +42607,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42696,7 +42696,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42785,7 +42785,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42874,7 +42874,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -42963,7 +42963,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43052,7 +43052,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43141,7 +43141,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43230,7 +43230,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43319,7 +43319,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43408,7 +43408,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43497,7 +43497,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43586,7 +43586,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43675,7 +43675,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43764,7 +43764,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43853,7 +43853,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -43942,7 +43942,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44031,7 +44031,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44120,7 +44120,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44209,7 +44209,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44298,7 +44298,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44387,7 +44387,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44476,7 +44476,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44565,7 +44565,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44654,7 +44654,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44743,7 +44743,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44832,7 +44832,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -44921,7 +44921,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45010,7 +45010,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45099,7 +45099,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45188,7 +45188,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45277,7 +45277,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45366,7 +45366,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45455,7 +45455,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45544,7 +45544,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45633,7 +45633,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45722,7 +45722,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45811,7 +45811,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45900,7 +45900,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -45989,7 +45989,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46078,7 +46078,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46167,7 +46167,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46256,7 +46256,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46345,7 +46345,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46434,7 +46434,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46523,7 +46523,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46612,7 +46612,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46701,7 +46701,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46790,7 +46790,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46879,7 +46879,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -46968,7 +46968,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47057,7 +47057,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47146,7 +47146,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47235,7 +47235,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47324,7 +47324,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47413,7 +47413,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47502,7 +47502,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47591,7 +47591,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47680,7 +47680,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47769,7 +47769,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47858,7 +47858,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -47947,7 +47947,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48036,7 +48036,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48125,7 +48125,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48214,7 +48214,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48303,7 +48303,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48392,7 +48392,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48481,7 +48481,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48570,7 +48570,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48659,7 +48659,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48748,7 +48748,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48837,7 +48837,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -48926,7 +48926,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49015,7 +49015,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49104,7 +49104,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49193,7 +49193,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49282,7 +49282,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49371,7 +49371,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49460,7 +49460,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49549,7 +49549,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49638,7 +49638,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49727,7 +49727,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49816,7 +49816,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49905,7 +49905,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -49994,7 +49994,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50083,7 +50083,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50172,7 +50172,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50261,7 +50261,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50350,7 +50350,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50439,7 +50439,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50528,7 +50528,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50617,7 +50617,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50706,7 +50706,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50795,7 +50795,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50884,7 +50884,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -50973,7 +50973,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51062,7 +51062,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51151,7 +51151,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51240,7 +51240,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51329,7 +51329,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51418,7 +51418,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51507,7 +51507,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51596,7 +51596,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51685,7 +51685,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51774,7 +51774,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51863,7 +51863,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -51952,7 +51952,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52041,7 +52041,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52130,7 +52130,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52219,7 +52219,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52308,7 +52308,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52397,7 +52397,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52486,7 +52486,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52575,7 +52575,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52664,7 +52664,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52753,7 +52753,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52842,7 +52842,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -52931,7 +52931,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53020,7 +53020,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53109,7 +53109,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53198,7 +53198,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53287,7 +53287,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53376,7 +53376,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53465,7 +53465,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53554,7 +53554,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53643,7 +53643,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53732,7 +53732,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53821,7 +53821,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53910,7 +53910,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -53999,7 +53999,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54088,7 +54088,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54177,7 +54177,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54266,7 +54266,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54355,7 +54355,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54444,7 +54444,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54533,7 +54533,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54622,7 +54622,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54711,7 +54711,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54800,7 +54800,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54889,7 +54889,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -54978,7 +54978,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55067,7 +55067,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55156,7 +55156,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55245,7 +55245,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55334,7 +55334,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55423,7 +55423,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55512,7 +55512,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55601,7 +55601,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55690,7 +55690,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55779,7 +55779,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55868,7 +55868,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -55957,7 +55957,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56046,7 +56046,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56135,7 +56135,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56224,7 +56224,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56313,7 +56313,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56402,7 +56402,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56491,7 +56491,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56580,7 +56580,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56669,7 +56669,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56758,7 +56758,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56847,7 +56847,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -56936,7 +56936,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57025,7 +57025,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57114,7 +57114,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57203,7 +57203,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57292,7 +57292,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57381,7 +57381,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57470,7 +57470,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57559,7 +57559,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57648,7 +57648,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57737,7 +57737,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57826,7 +57826,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -57915,7 +57915,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58004,7 +58004,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58093,7 +58093,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58182,7 +58182,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58271,7 +58271,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58360,7 +58360,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58449,7 +58449,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58538,7 +58538,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58627,7 +58627,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58716,7 +58716,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58805,7 +58805,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58894,7 +58894,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -58983,7 +58983,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59072,7 +59072,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59161,7 +59161,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59250,7 +59250,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59339,7 +59339,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59428,7 +59428,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59517,7 +59517,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59606,7 +59606,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59695,7 +59695,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59784,7 +59784,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59873,7 +59873,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -59962,7 +59962,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60051,7 +60051,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60140,7 +60140,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60229,7 +60229,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60318,7 +60318,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60407,7 +60407,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60496,7 +60496,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60585,7 +60585,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60674,7 +60674,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60763,7 +60763,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60852,7 +60852,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -60941,7 +60941,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61030,7 +61030,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61119,7 +61119,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61208,7 +61208,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61297,7 +61297,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61386,7 +61386,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61475,7 +61475,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61564,7 +61564,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61653,7 +61653,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61742,7 +61742,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61831,7 +61831,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -61920,7 +61920,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62009,7 +62009,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62098,7 +62098,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62187,7 +62187,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62276,7 +62276,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62365,7 +62365,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62454,7 +62454,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62543,7 +62543,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62632,7 +62632,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62721,7 +62721,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62810,7 +62810,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62899,7 +62899,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -62988,7 +62988,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
@@ -63077,7 +63077,7 @@
         "daily_provenance": "none",
         "day_convention": "instant 16:00 UTC",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-05",
+        "metadata_fetched_at": "2026-12-06",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "MSS"
