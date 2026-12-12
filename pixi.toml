@@ -26,7 +26,9 @@ zarr = ">=3.3"
 # 0.3.6 adds FMIClient (Finland, egagli/easysnowdata#37); 0.3.7 adds CDEC
 # sensor_durations, which decide which CDEC sites are daily (#66); 0.3.8
 # returns CDEC's daily series unbounded again, so archives built from it
-# stop tripping the shrink guard (#67).
+# stop tripping the shrink guard (#67). USGSClient (USGS snow stations) is
+# newer than 0.3.8: until the pin reaches the release that has it, the USGS
+# inventory is carried from data/inventories/ and its refresh is skipped.
 easysnowdata = ">=0.3.8"
 
 [feature.dev.dependencies]
@@ -53,6 +55,7 @@ fetch-data-slf = "python -m scripts.get_all_stations_data --network slf"
 fetch-data-snih = "python -m scripts.get_all_stations_data --network snih"
 fetch-data-ceaza = "python -m scripts.get_all_stations_data --network ceaza"
 fetch-data-fmi = "python -m scripts.get_all_stations_data --network fmi"
+fetch-data-usgs = "python -m scripts.get_all_stations_data --network usgs"
 finalize-data    = "python -m scripts.get_all_stations_data --finalize-only --archive _site/all_station_csvs.tar.xz"
 build-archive    = "python -m scripts.get_all_stations_data --archive-only --archive _site/all_station_csvs.tar.xz"
 live-map         = "python -m scripts.generate_live_map"

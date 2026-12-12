@@ -369,7 +369,7 @@ DESIGN.md §6.1):**
 | `state` | State / province / country code |
 | `network_code` | Network label, verbatim from the source (SNTL, MSNT, CCSS, BCSS, NVE, YSS, …) |
 | `operator` | Agency maintaining the physical site — only when certain, else `null` (DESIGN.md §5) |
-| `client` | Access-path module: `"awdb"`, `"cdec"`, `"databc"`, `"nve"`, `"yukon"`, `"hydroquebec"`, `"alberta"`, `"slf"`, `"snih"`, `"ceaza"`, `"fmi"` |
+| `client` | Access-path module: `"awdb"`, `"cdec"`, `"databc"`, `"nve"`, `"yukon"`, `"hydroquebec"`, `"alberta"`, `"slf"`, `"snih"`, `"ceaza"`, `"fmi"`, `"usgs"` |
 | `data_provider` | Human-readable organization/portal behind that access path |
 | `status`, `is_active` | Active status as reported/derived |
 | `begin_date`, `end_date` | Period of record from source metadata |
@@ -1326,6 +1326,74 @@ year is not picked up.
 - Licence: https://en.ilmatieteenlaitos.fi/open-data-licence
 - Station table: https://en.ilmatieteenlaitos.fi/observation-stations
 
+### 6.16 USGS — snow and meteorological stations (USGS)
+
+> USGS Water Data APIs, **public domain** (US government data; the DOI
+> record says CC0 1.0). Cite "USGS Water Data for the Nation",
+> [doi:10.5066/F7P55KJN](https://doi.org/10.5066/F7P55KJN).
+
+**Data source:** USGS Water Data OGC API v1
+(<https://api.waterdata.usgs.gov/ogcapi/v1>; collections
+`time-series-metadata`, `monitoring-locations`, `continuous`, `daily`)
+**Client:** `usgs` (easysnowdata's `USGSClient`; no account, an optional
+API key in `API_USGS_PAT` raises the rate limit)
+**Stations:** 37 USGS monitoring locations with a SWE or snow-depth series
+(December 2026; 22 active, i.e. a series ending within 90 days). Most are
+Next Generation Water Observing System (NGWOS) meteorological stations in
+the Colorado headwaters (16), which measure SWE, depth, snow density and
+liquid water content every 15 minutes or hourly. The rest are highway and
+road-salt study sites in Connecticut, Massachusetts, New York and Rhode
+Island (depth only), Biscuit Brook in the Catskills (gamma SWE), Tepee and
+Sheep Creek in Wyoming, single sites in California, Nevada and New Mexico,
+and a few sites with only field-measured depth.
+Codes are `USGS-<site number>`. NRCS's AWDB does not carry them.
+**In the archive:** 32 daily-or-better candidates; 31 pass the daily probe
+(2026-12-12). Sheep Creek (WY) has six weeks of data so far and fails it.
+The six non-candidates have field measurements only.
+**Period of record:** depth from 2001 (Tijeras, NM); hourly SWE from 2021
+(Senator Beck, CO); most NGWOS stations from 2022–2023
+**Temporal resolution:** two stations have a USGS daily depth series
+(Cambridge Reservoir, MA, a daily maximum; Hardscrabble Creek, NV, a daily
+mean, 2016–2019), used as is (`usgs_daily_source: native`, `day_convention: unknown`:
+the API does not state the day boundary). The other 29 have no USGS daily
+series: their daily value is the mean of the on-the-hour readings over the
+station's local **standard-time** day (`usgs_daily_source:
+resampled_hourly`, `daily_provenance: resampled_hourly`,
+`day_convention: mean of day UTC-07:00` in Colorado). The current local day
+and the first local day of each request are left out, because they are
+incomplete.
+**Operator:** U.S. Geological Survey (the client names the operator only
+where the monitoring location's agency is the USGS)
+
+**Two sensors for one variable.** Biscuit Brook has two SWE series (the
+potassium and thallium channels of a gamma sensor). The archive takes the
+USGS primary series first and fills its gaps from the second
+(`usgs_first_sensor`).
+
+**Provisional data.** Most recent values are provisional and not yet
+reviewed by the USGS. Isolated one-day spikes are dropped with the CEAZA
+filter (§6.14); sustained artefacts are not (§9.9). Each night re-reads the
+last 60 days (`USGS_LOOKBACK_DAYS`) and merges them in, so revisions inside
+that window reach the revision log; a value the USGS later deletes stays in
+the archive.
+
+**easysnowdata version.** `USGSClient` is newer than the pinned
+easysnowdata (0.3.8). Until the pin reaches the release that has it, the
+nightly inventory step carries `data/inventories/usgs_stations.geojson`
+forward and the USGS fetch job logs a warning and refreshes nothing; the
+CSVs committed on 2026-12-12 stay as they are.
+
+| | Requests | Time |
+|---|---|---|
+| Nightly, steady state | 4 station-list requests (inventory), then one data request per station | ~10 s |
+| First run (backfill, once; measured 2026-12-12) | one per station and 1000-day window | 5 min; 32 CSVs, 0.7 MB |
+
+**Links**
+- API documentation: https://api.waterdata.usgs.gov/docs/ogcapi/
+- API key sign-up: https://api.waterdata.usgs.gov/signup/
+- NGWOS: https://www.usgs.gov/mission-areas/water-resources/science/next-generation-water-observing-system-ngwos
+- Citation: https://doi.org/10.5066/F7P55KJN
+
 ---
 
 ## 7. Data Access Methods and Design Philosophy
@@ -1709,6 +1777,28 @@ an independent observation network.  If a direct ECCC client is ever added,
 it will duplicate these sites and should be de-duplicated by lat/lon plus
 name — the same situation as BC and CCSS stations appearing under both
 `awdb`/`MSNT` and their native clients (see [§9.2](#92-duplicate-stations)).
+
+### 9.9 USGS provisional snow series with summer artefacts
+
+At a few USGS stations, provisional data still holds values that cannot be
+snow. They are archived as the USGS publishes them, because no documented
+rule tells snow from sensor error, and the USGS may revise them. Checked
+2026-12-12:
+
+- **Cambridge Reservoir, MA (`USGS-422518071162501`)**: the 2026 daily
+  depth maximum reads 70–150 cm from June to October. Earlier years have no
+  summer values at all.
+- **Needham, MA (`USGS-421650071120401`)**, **Vanderwhacker Brook, NY
+  (`USGS-01315226`)** and **Ranch Creek Meadow, CO (`USGS-395448105453601`)**:
+  depths of 5–85 cm in July and August.
+- **Biscuit Brook, NY (`USGS-415937074301201`)**: the gamma SWE sensor
+  jumps to tens of centimetres or metres for single days between May and
+  October. The spike filter drops most of
+  these, but not the three that sit next to a gap in the record (78 cm on
+  2024-10-20, 539 cm on 2025-05-20, 77 cm on 2026-06-24).
+
+The other Colorado NGWOS stations read 0 in July and August, apart from
+late-lying snow at Senator Beck on 1–2 July 2023.
 
 ---
 

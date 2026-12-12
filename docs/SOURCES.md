@@ -119,6 +119,15 @@ Per-network documentation, APIs, portals, and design literature
 - Corrections to the original request (parameter names, time limits,
   station list): egagli/easysnowdata#37, comment of 2026-10-31
 
+## USGS (United States)
+
+- Water Data OGC API documentation: <https://api.waterdata.usgs.gov/docs/ogcapi/>
+- API key sign-up (optional): <https://api.waterdata.usgs.gov/signup/>
+- Citation, "USGS Water Data for the Nation": <https://doi.org/10.5066/F7P55KJN>
+- Next Generation Water Observing System (most of the snow stations):
+  <https://www.usgs.gov/mission-areas/water-resources/science/next-generation-water-observing-system-ngwos>
+- Client: `easysnowdata.stations.clients.USGSClient` (its README section 21)
+
 ## Leads not yet archived
 
 Links collected in issue #29, checked on 2026-10-27. None of them is a

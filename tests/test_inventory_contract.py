@@ -19,7 +19,7 @@ DATA_DIR = REPO_ROOT / "data" / "stations"
 
 KNOWN_CLIENTS = {
     "awdb", "cdec", "databc", "nve", "yukon", "hydroquebec", "alberta",
-    "slf", "snih", "ceaza", "fmi",
+    "slf", "snih", "ceaza", "fmi", "usgs",
 }
 
 # Interval vocabulary (DESIGN.md §3.3)

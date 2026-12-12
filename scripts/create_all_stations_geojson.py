@@ -94,10 +94,24 @@ from easysnowdata.stations.clients.yukon.yukon_client import (
 )
 
 from scripts.get_all_stations_data import (
+    USGS_UTC_OFFSETS,
     ceaza_sensor_plan,
     ceaza_user,
     prune_non_daily_duplicates,
 )
+
+# Released after the easysnowdata this repo is pinned to; see
+# get_all_stations_data for the matching guard.
+try:
+    from easysnowdata.stations.clients.usgs import USGSClient
+    from easysnowdata.stations.clients.usgs.usgs_client import (
+        CITATION_DOI as USGS_CITATION_DOI,
+        DOC_URL as USGS_DOC_URL,
+    )
+except ImportError:  # pragma: no cover - depends on the installed release
+    USGSClient = None  # type: ignore[assignment,misc]
+    USGS_CITATION_DOI = "https://doi.org/10.5066/F7P55KJN"
+    USGS_DOC_URL = "https://api.waterdata.usgs.gov/docs/ogcapi/"
 
 logging.basicConfig(
     level=logging.INFO,
@@ -125,6 +139,7 @@ SLF_GEOJSON_OUT = INVENTORY_DIR / "slf_stations.geojson"
 SNIH_GEOJSON_OUT = INVENTORY_DIR / "snih_stations.geojson"
 CEAZA_GEOJSON_OUT = INVENTORY_DIR / "ceaza_stations.geojson"
 FMI_GEOJSON_OUT = INVENTORY_DIR / "fmi_stations.geojson"
+USGS_GEOJSON_OUT = INVENTORY_DIR / "usgs_stations.geojson"
 
 # AWDB networks queried for the all-stations GeoJSON.  SNOW (manual snow
 # courses, ~2,700) and MPRC (aerial markers, ~260) carry WTEQ/SNWD at
@@ -213,6 +228,7 @@ DATA_PROVIDERS: dict[str, str] = {
     "snih": "SNIH / SIPH Argentina (Base de Datos Hidrológica Integrada)",
     "ceaza": "CEAZA-Met (Datos provistos por el laboratorio de meteorología CEAZA)",
     "fmi": "FMI open data (opendata.fmi.fi)",
+    "usgs": "USGS Water Data APIs (api.waterdata.usgs.gov)",
 }
 
 # Open Government Licence – Yukon, as linked from the Open Yukon dataset pages.
@@ -554,6 +570,15 @@ DAY_CONVENTIONS: dict[str, str] = {
     # (15 days, January-April 2024). Manual stations' reading time is not
     # stated, so they stay "unknown".
     "fmi:FMI_AWS": "instant 06:00 UTC",
+    # USGS daily values (two depth stations): the API does not state their
+    # day boundary. Stations without one: the mean of their hourly readings
+    # over the station's standard-time day, set by usgs_station_to_feature
+    # from the keys below.
+    "usgs": "unknown",
+    **{
+        f"usgs:resampled:{zone}": f"mean of day UTC{hours:+03d}:00"
+        for zone, hours in USGS_UTC_OFFSETS.items()
+    },
 }
 
 
@@ -2752,6 +2777,153 @@ def run_fmi_workflow(
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+# ── USGS workflow ─────────────────────────────────────────────────────────────
+
+USGS_NOTE = (
+    "USGS Water Data APIs, public domain (cite USGS Water Data for the "
+    f"Nation, {USGS_CITATION_DOI}). Most recent values are provisional and "
+    "may be revised by the USGS."
+)
+
+# One interval per data_variables entry (DESIGN.md §3.3), the best the
+# series offers: a USGS daily statistic, else the on-the-hour readings of a
+# continuous series, else field measurements.
+_USGS_INTERVAL_ORDER = ("daily", "hourly", "instantaneous", "periodic")
+
+
+def _usgs_interval(intervals: list[str] | str | None) -> str | None:
+    if isinstance(intervals, str):
+        intervals = [intervals]
+    for name in _USGS_INTERVAL_ORDER:
+        if name in (intervals or []):
+            return name
+    return None
+
+
+def _usgs_data_variables(meta: dict) -> list[dict]:
+    """One entry per USGS series, from ``USGSClient.get_metadata``."""
+    dvars: list[dict] = []
+    for dv in meta.get("data_variables") or []:
+        interval = _usgs_interval(dv.get("interval"))
+        stat = dv.get("statistic")
+        notes = [dv.get("notes") or ""]
+        if interval == "daily" and stat:
+            notes.append(f"USGS daily {stat}.")
+        notes.append(f"Series {dv.get('sensor')}.")
+        dvars.append({
+            "name": f"{dv.get('name')}:{dv.get('sensor')}",
+            "type": dv.get("type"),
+            "interval": interval,
+            "units": dv.get("output_units"),
+            "description": dv.get("native_name"),
+            "notes": " ".join(n for n in notes if n).strip() or None,
+            "begin_date": dv.get("begin_date"),
+            "end_date": dv.get("end_date"),
+            "n_obs": None,
+        })
+    return dvars
+
+
+def usgs_daily_source(dvars: list[dict]) -> str:
+    """``native`` or ``resampled_hourly``: where a USGS station's daily snow
+    values come from (:func:`cdec_daily_source`'s rule; USGS stations have
+    no event series)."""
+    return cdec_daily_source(dvars)
+
+
+def usgs_station_to_feature(meta: dict) -> dict:
+    """Convert ``USGSClient.get_metadata``'s dict to a feature."""
+    code = str(meta.get("station_id") or "")
+    lat = meta.get("latitude")
+    lon = meta.get("longitude")
+    active = meta.get("status") == "Active"
+    tz = meta.get("time_zone")
+    props: dict[str, Any] = {
+        "code": code,
+        "name": meta.get("name") or code,
+        "latitude": lat,
+        "longitude": lon,
+        "elevation_m": meta.get("elevation_m"),
+        "state": meta.get("state"),
+        "county": meta.get("county"),
+        "huc": meta.get("huc"),
+        "site_type": meta.get("site_type"),
+        # The monitoring location's agency; the client names it only when
+        # it is the USGS (DESIGN.md §5).
+        "operator": meta.get("operator"),
+        "agency_code": meta.get("agency_code"),
+        "client": "usgs",
+        "data_provider": DATA_PROVIDERS["usgs"],
+        "network_code": "USGS",
+        "notes": USGS_NOTE,
+        "status": meta.get("status"),
+        "is_active": active,
+        "begin_date": meta.get("begin_date"),
+        "end_date": None if active else meta.get("end_date"),
+        "station_url": meta.get("station_url"),
+        "station_image_url": None,
+        "station_camera_url": None,
+        "usgs_site_number": code.removeprefix("USGS-"),
+        "usgs_time_zone": tz,
+        "usgs_uses_dst": meta.get("uses_dst"),
+        "measurement_method": meta.get("measurement_method"),
+        "metadata_fetched_at": date.today().isoformat(),
+    }
+    dvars = _usgs_data_variables(meta)
+    props.update(_daily_candidate_props(dvars))
+    source = usgs_daily_source(dvars)
+    props["usgs_daily_source"] = source
+    if source == "resampled_hourly" and props.get("daily_or_better"):
+        props["daily_provenance"] = source
+        found = DAY_CONVENTIONS.get(f"usgs:resampled:{str(tz or '').upper()}")
+        if found:
+            props["day_convention"] = found
+        props["notes"] = (
+            f"{USGS_NOTE} No USGS daily series: daily values are the mean of "
+            "the on-the-hour readings over the local standard-time day."
+        )
+    elif source == "native" and props.get("daily_or_better"):
+        stats = sorted({
+            d["notes"].split("USGS daily ")[1].split(".")[0]
+            for d in dvars
+            if d.get("type") in ("swe", "snwd") and d.get("interval") == "daily"
+            and "USGS daily " in (d.get("notes") or "")
+        })
+        props["notes"] = (
+            f"{USGS_NOTE} Daily values are the USGS daily "
+            f"{' / '.join(stats) or 'statistic'}; the API does not state "
+            "the day boundary."
+        )
+    return make_feature(lon, lat, props)
+
+
+def run_usgs_workflow(client: Any = None) -> tuple[list[dict], list[dict]]:
+    """Fetch USGS snow stations; return (all_features, daily_features).
+
+    Four requests, all in ``get_all_stations``; ``get_metadata`` reads the
+    client's cache.
+    """
+    client = client or USGSClient()
+    print("=" * 60)
+    print("[USGS] Fetching USGS snow stations (Water Data API v1)")
+    try:
+        stations = client.get_all_stations()
+    except Exception as exc:
+        logger.error("USGS station fetch failed: %s", exc)
+        return [], []
+    print(f"  Total USGS snow stations: {len(stations):,}")
+    all_features = [
+        usgs_station_to_feature(client.get_metadata(s["station_id"]))
+        for s in stations
+    ]
+    daily_features = [
+        f for f in all_features
+        if f["properties"].get("has_daily_swe") or f["properties"].get("has_daily_snwd")
+    ]
+    print(f"  Daily-or-better candidates: {len(daily_features):,}")
+    return all_features, daily_features
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(
         description=(
@@ -2825,6 +2997,11 @@ def main() -> None:
         "--skip-fmi",
         action="store_true",
         help="Skip FMI (Finland) client",
+    )
+    ap.add_argument(
+        "--skip-usgs",
+        action="store_true",
+        help="Skip USGS Water Data APIs client",
     )
     args = ap.parse_args()
 
@@ -3297,6 +3474,57 @@ def main() -> None:
         daily_count += len(fmi_daily)
         print(f"[FMI] {len(fmi_daily):,} daily candidates added to merged GeoJSON")
 
+    # ── USGS ──────────────────────────────────────────────────────────────────
+    # USGSClient is newer than the pinned easysnowdata; until the pin
+    # reaches it, a previously built inventory is still carried.
+    if not args.skip_usgs:
+        usgs_all: list[dict] = []
+        usgs_daily: list[dict] = []
+        if USGSClient is None:
+            print(
+                "[USGS] skipped: the installed easysnowdata has no USGSClient "
+                "(raise the easysnowdata pin)"
+            )
+        else:
+            try:
+                usgs_all, usgs_daily = run_usgs_workflow()
+            except Exception as exc:
+                logger.warning("[USGS] Workflow failed: %s", exc)
+        if USGSClient is not None or USGS_GEOJSON_OUT.exists():
+            usgs_all, usgs_daily, fresh = keep_previous_if_empty(
+                "USGS", USGS_GEOJSON_OUT, usgs_all, usgs_daily
+            )
+            if fresh:
+                write_geojson(
+                    USGS_GEOJSON_OUT,
+                    usgs_all,
+                    {
+                        "generated": today,
+                        "source": "USGS Water Data OGC API v1 — https://api.waterdata.usgs.gov/ogcapi/v1",
+                        "client": "usgs",
+                        "license": "Public domain (CC0 1.0 on the DOI record)",
+                        "attribution": "U.S. Geological Survey",
+                        "description": (
+                            "USGS monitoring locations with a SWE or snow-depth "
+                            "series: mostly NGWOS meteorological stations in the "
+                            "Colorado headwaters (hourly SWE, depth, density), "
+                            "plus highway and research sites in the Northeast "
+                            "and Wyoming. usgs_daily_source says whether the "
+                            "archive uses a USGS daily series or the mean of "
+                            "hourly readings. Codes are USGS-<site number>."
+                        ),
+                        "references": [
+                            USGS_DOC_URL,
+                            USGS_CITATION_DOI,
+                            "https://www.usgs.gov/mission-areas/water-resources/science/next-generation-water-observing-system-ngwos",
+                        ],
+                        "total": len(usgs_all),
+                    },
+                )
+            all_features_merged.extend(usgs_all)
+            daily_count += len(usgs_daily)
+            print(f"[USGS] {len(usgs_daily):,} daily candidates added to merged GeoJSON")
+
     # ── Write merged all_snow_stations.geojson ──────────────────────────────
     all_features_merged = drop_invalid_coordinates(all_features_merged)
     retained = retain_vanished_stations(
@@ -3365,8 +3593,8 @@ def main() -> None:
                 "networks), CDEC (California), DataBC (BC, Canada), NVE "
                 "(Norway), Yukon AquaCache, Hydro-Québec (Québec; CC "
                 "BY-NC 4.0, non-commercial), Alberta River Basins, SLF "
-                "(Switzerland), SNIH (Argentina), CEAZA-Met (Chile) and "
-                "FMI (Finland) "
+                "(Switzerland), SNIH (Argentina), CEAZA-Met (Chile), "
+                "FMI (Finland) and USGS (United States) "
                 "— including periodic snow "
                 "courses and other manual sites. daily_or_better marks "
                 "stations with a (probe-verified, see daily_verified) "

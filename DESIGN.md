@@ -249,6 +249,8 @@ or a fixed UTC offset.
 | CEAZA | `mean of day UTC-04:00` | CEAZA web service |
 | FMI automatic weather stations (`FMI_AWS`) | `instant 06:00 UTC` | checked first-hand: daily `snow` = hourly `snow_aws` at 06 UTC, Sodankylä and Helsinki, 15 days in 2024 |
 | FMI manual stations (`FMI_CLIM`, `FMI_WS`, `FMI_PRCP`) | `unknown` | reading time not stated by the service |
+| USGS with a USGS daily series (`usgs_daily_source` native) | `unknown` | the API does not state the daily values' day boundary |
+| USGS without one (`resampled_hourly`) | `mean of day UTC-05:00` … `UTC-08:00` (the station's standard time) | pipeline mean of the on-the-hour readings (`usgs_daily_from_hourly`) |
 
 The daily job starts at 17:00 UTC, after SNOTEL's midnight reading
 (08:00 UTC), CDEC's (≈12:00–13:00 UTC) and DataBC's (16:00 UTC), so every

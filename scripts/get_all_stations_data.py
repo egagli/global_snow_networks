@@ -48,6 +48,12 @@ CSV schema (all clients)
   the spike filter (:func:`snih_daily_from_raw`).
   FMI: daily ``snow`` in cm (at automatic stations the 06:00 UTC reading);
   the source's -1 for snow-free ground is written as 0. No SWE.
+  USGS: SWE (72341, mm ÷ 10) and depth (72189 m × 100; 72198 ft, 82300 in),
+  converted by USGSClient. Stations with a USGS daily snow series use it;
+  the rest get the mean of their on-the-hour readings over the station's
+  local standard-time day (:func:`usgs_daily_from_hourly`), one sensor per
+  variable per day, the primary series first; isolated one-day spikes
+  dropped (:func:`ceaza_despike`).
 
 Hydro-Québec's feed keeps only ~10 days, so its CSVs are *merged* into
 rather than replaced (``StationWriter.store(merge=True)``): the archive
@@ -95,6 +101,17 @@ from easysnowdata.stations.clients.nve import NVEClient, NVEError
 from easysnowdata.stations.clients.slf import SLFClient, SLFError
 from easysnowdata.stations.clients.snih import SNIHClient, SNIHError
 from easysnowdata.stations.clients.yukon import YukonClient, YukonError
+
+# USGSClient arrived after the release this repo is pinned to; until the pin
+# reaches it, the USGS refresh reports itself skipped instead of failing the
+# import of every other network.
+try:
+    from easysnowdata.stations.clients.usgs import USGSClient, USGSError
+except ImportError:  # pragma: no cover - depends on the installed release
+    USGSClient = None  # type: ignore[assignment,misc]
+
+    class USGSError(Exception):  # type: ignore[no-redef]
+        """Stand-in so ``except USGSError`` still parses."""
 
 # INFO so client-level diagnostics (e.g. NVE series-index coverage) are
 # visible in CI logs.
@@ -272,6 +289,8 @@ def passed_provenance(props: dict) -> str:
         "resampled_hourly", "resampled_sub_daily"
     ):
         return str(props["cdec_daily_source"])
+    if client == "usgs" and props.get("usgs_daily_source") == "resampled_hourly":
+        return "resampled_hourly"
     if client == "snih":
         through = props.get("snih_validated_through")
         latest = props.get("latest_record_date")
@@ -1976,6 +1995,182 @@ def refresh_fmi(
 
 # ── Finalize from existing CSVs ───────────────────────────────────────────────
 
+# ── USGS refresh ──────────────────────────────────────────────────────────────
+
+# Archived stations are re-read over this many days, so provisional values
+# the USGS revises in the meantime are picked up (merged, revisions logged).
+USGS_LOOKBACK_DAYS = 60
+
+# Station-local standard time, from the monitoring location's time zone
+# abbreviation (the USGS records the standard zone and a DST flag). Daily
+# means use the standard-time day all year, as a fixed offset.
+USGS_UTC_OFFSETS: dict[str, int] = {
+    "EST": -5, "CST": -6, "MST": -7, "PST": -8, "AKST": -9, "HST": -10,
+}
+
+
+def usgs_utc_offset(time_zone: str | None) -> int:
+    """Hours from UTC of a USGS site's standard time; raises when unknown
+    (DESIGN.md §3.6: no silent fallback to UTC)."""
+    try:
+        return USGS_UTC_OFFSETS[str(time_zone or "").upper()]
+    except KeyError:
+        raise ValueError(f"unknown USGS time zone {time_zone!r}") from None
+
+
+def usgs_first_sensor(records: list[dict]) -> list[dict]:
+    """One value per (type, date): the first non-null in record order.
+
+    USGSClient returns a station's series primary first, so where a station
+    has two sensors for one variable (Biscuit Brook has two SWE series) the
+    primary's value is kept and the other fills only its gaps.
+    """
+    out: dict[tuple[str, str], dict] = {}
+    for r in records:
+        if r.get("value") is None:
+            continue
+        key = (str(r.get("type")), str(r.get("date"))[:10])
+        out.setdefault(key, r)
+    return list(out.values())
+
+
+def usgs_daily_from_hourly(
+    records: list[dict],
+    utc_offset_h: int,
+    first_day: date | None = None,
+    before_day: date | None = None,
+) -> list[dict]:
+    """Daily means of hourly records over the local standard-time day.
+
+    Grouped per sensor first, then one sensor per variable per day
+    (:func:`usgs_first_sensor`). Days before *first_day* and from
+    *before_day* on are dropped: the request's first local day and the
+    current one are incomplete, and storing a partial mean over an archived
+    full one would log a false revision.
+    """
+    shift = timedelta(hours=utc_offset_h)
+    sums: dict[tuple[str, str, str], list[float]] = {}
+    meta: dict[tuple[str, str, str], dict] = {}
+    for r in records:
+        if r.get("value") is None or not r.get("datetime"):
+            continue
+        stamp = datetime.fromisoformat(str(r["datetime"]).replace("Z", "+00:00"))
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=timezone.utc)
+        day = (stamp.astimezone(timezone.utc) + shift).date()
+        if (first_day and day < first_day) or (before_day and day >= before_day):
+            continue
+        key = (str(r.get("sensor")), str(r["type"]), day.isoformat())
+        sums.setdefault(key, []).append(float(r["value"]))
+        meta.setdefault(key, r)
+    daily = [
+        {
+            "station_id": meta[key].get("station_id"),
+            "date": key[2],
+            "type": key[1],
+            "variable": meta[key].get("variable"),
+            "value": round(sum(v) / len(v), 3),
+            "units": meta[key].get("units"),
+            "interval": "daily",
+            "sensor": key[0],
+        }
+        for key, v in sums.items()
+    ]
+    # Keep the client's sensor order (primary first) for the per-day pick.
+    order = {}
+    for r in records:
+        order.setdefault(str(r.get("sensor")), len(order))
+    daily.sort(key=lambda r: (order.get(r["sensor"], 0), r["date"]))
+    return usgs_first_sensor(daily)
+
+
+def refresh_usgs(
+    stations: list[tuple[int, str]],
+    writer: StationWriter,
+    now: datetime | None = None,
+    client: Any = None,
+) -> None:
+    """Refresh USGS station CSVs, one station per request.
+
+    ``usgs_daily_source`` (set by the inventory) says where a station's
+    daily values come from: ``native`` — the USGS daily series (two depth
+    stations in December 2026); ``resampled_hourly`` — the mean of the
+    on-the-hour readings over the local standard-time day (DESIGN.md §4:
+    resample only without a native daily). Full record the first time;
+    afterwards the last :data:`USGS_LOOKBACK_DAYS` days, merged in.
+    Values are mostly provisional sensor data: isolated one-day spikes are
+    dropped with the CEAZA filter (:func:`ceaza_despike`; the gamma SWE
+    sensors at Biscuit Brook jump to metres for a day in summer), but
+    sustained artefacts the USGS has not yet reviewed remain (README §9).
+    """
+    stats = writer.stats
+    if not stations:
+        return
+    if client is None:
+        if USGSClient is None:
+            msg = (
+                "the installed easysnowdata has no USGSClient; raise the "
+                "easysnowdata pin to the first release that has it"
+            )
+            logging.error("[USGS] skipped: %s", msg)
+            print(f"::warning title=USGS refresh::{msg}")
+            return
+        client = USGSClient()
+    now = now or datetime.now(timezone.utc)
+    today = now.date()
+    print(f"  [USGS] Fetching daily SWE + snow depth for {len(stations)} stations...")
+    updated = 0
+    for feat_idx, code in stations:
+        props = writer.features[feat_idx]["properties"]
+        source = props.get("usgs_daily_source") or "native"
+        archived = station_csv_path(writer.data_dir, code).exists()
+        start = (
+            today - timedelta(days=USGS_LOOKBACK_DAYS)
+            if archived
+            else date.fromisoformat(str(props.get("begin_date") or "1900-01-01")[:10])
+        )
+        try:
+            if source == "resampled_hourly":
+                offset = usgs_utc_offset(props.get("usgs_time_zone"))
+                records = client.get_data(
+                    station_ids=[code], variables=["swe", "snwd"],
+                    interval="hourly",
+                    begin_date=(start - timedelta(days=1)).isoformat(),
+                    end_date=today.isoformat(),
+                )
+                local_today = (now.astimezone(timezone.utc) + timedelta(hours=offset)).date()
+                daily = usgs_daily_from_hourly(
+                    records, offset,
+                    first_day=start if archived else None,
+                    before_day=local_today,
+                )
+            else:
+                records = client.get_data(
+                    station_ids=[code], variables=["swe", "snwd"],
+                    interval="daily",
+                    begin_date=start.isoformat(), end_date=today.isoformat(),
+                )
+                daily = usgs_first_sensor(records)
+        except (USGSError, requests.exceptions.RequestException, ValueError) as exc:
+            stats.failed_batches += 1
+            print(f"  [USGS] {code} FAILED ({exc})")
+            continue
+        if daily:
+            stats.fetched += 1
+        df = _station_records_to_df(daily)
+        if archived and not df.empty:
+            # Despike the merged series, as for CDEC's resampled sites, so a
+            # spike on the window's edge is judged once both neighbours exist.
+            old = read_station_csv(station_csv_path(writer.data_dir, code))
+            new = _as_numeric(df).set_index("date")
+            df = new.combine_first(old.set_index("date")).reset_index()
+        if not df.empty:
+            df = ceaza_despike(df)
+        if writer.store(feat_idx, code, "usgs", df):
+            updated += 1
+    print(f"  [USGS] updated {updated} station CSVs")
+
+
 def finalize_from_csvs(
     geojson_path: Path,
     data_dir: Path,
@@ -2081,7 +2276,7 @@ def main() -> None:
         "--network",
         choices=[
             "awdb", "cdec", "databc", "nve", "yukon", "hydroquebec",
-            "alberta", "slf", "snih", "ceaza", "fmi",
+            "alberta", "slf", "snih", "ceaza", "fmi", "usgs",
         ],
         default=None,
         help=(
@@ -2178,6 +2373,7 @@ def main() -> None:
     snih_stations: list[tuple[int, str]] = []
     ceaza_stations: list[tuple[int, str]] = []
     fmi_stations: list[tuple[int, str]] = []
+    usgs_stations: list[tuple[int, str]] = []
 
     stats = RefreshStats()
     for idx, feat in enumerate(features):
@@ -2219,6 +2415,8 @@ def main() -> None:
             ceaza_stations.append((idx, code))
         elif client_name == "fmi":
             fmi_stations.append((idx, code))
+        elif client_name == "usgs":
+            usgs_stations.append((idx, code))
         else:
             # No silent fallback (DESIGN.md §3.6): a feature without a
             # known client cannot be refreshed.  Loud, counted, skipped —
@@ -2244,6 +2442,7 @@ def main() -> None:
     run_snih = (network in (None, "snih")) and bool(snih_stations)
     run_ceaza = (network in (None, "ceaza")) and bool(ceaza_stations)
     run_fmi = (network in (None, "fmi")) and bool(fmi_stations)
+    run_usgs = (network in (None, "usgs")) and bool(usgs_stations)
 
     total = sum([
         len(awdb_stations) if run_awdb else 0,
@@ -2257,6 +2456,7 @@ def main() -> None:
         len(snih_stations) if run_snih else 0,
         len(ceaza_stations) if run_ceaza else 0,
         len(fmi_stations) if run_fmi else 0,
+        len(usgs_stations) if run_usgs else 0,
     ])
 
     print("=" * 70)
@@ -2277,6 +2477,7 @@ def main() -> None:
         f"SNIH: {len(snih_stations) if run_snih else 'skip'}  "
         f"CEAZA: {len(ceaza_stations) if run_ceaza else 'skip'}  "
         f"FMI: {len(fmi_stations) if run_fmi else 'skip'}  "
+        f"USGS: {len(usgs_stations) if run_usgs else 'skip'}  "
         f"(total: {total:,})"
     )
     print("=" * 70)
@@ -2317,6 +2518,8 @@ def main() -> None:
         refresh_ceaza(ceaza_stations, writer)
     if run_fmi:
         refresh_fmi(fmi_stations, writer)
+    if run_usgs:
+        refresh_usgs(usgs_stations, writer)
     if network == "hydroquebec" and not run_hydroquebec:
         # The inventory has no Hydro-Québec stations to refresh — e.g.
         # stage 1 could not list them.  Say so where the run summary shows it.

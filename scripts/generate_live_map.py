@@ -1283,6 +1283,7 @@ const NET_LABELS = {
   FMI_AWS:"FMI automatic weather station", FMI_CLIM:"FMI climate station",
   FMI_WS:"FMI weather station", FMI_PRCP:"FMI precipitation station",
   FMI_AIRP:"FMI airport weather station",
+  USGS:"USGS (United States)",
 };
 
 // The network legend shows one row per group: toggling it toggles every
@@ -1318,6 +1319,7 @@ const NET_SHAPES = {
   SNIH:'<polygon points="6.00,11.00 1.24,7.55 3.06,1.95 8.94,1.95 10.76,7.55" fill="#666" stroke="#fff" stroke-width="0.5"/>',
   CEAZA:'<polygon points="1.00,6.00 8.50,1.67 8.50,10.33" fill="#666" stroke="#fff" stroke-width="0.5"/>',
   HQ:'<polygon points="6.00,1.00 9.91,2.88 10.87,7.11 8.17,10.50 3.83,10.50 1.13,7.11 2.09,2.88" fill="#666" stroke="#fff" stroke-width="0.5"/>',
+  USGS:'<polygon points="6.00,0.50 7.45,4.00 11.23,4.30 8.35,6.76 9.23,10.45 6.00,8.47 2.77,10.45 3.65,6.76 0.77,4.30 4.55,4.00" fill="#666" stroke="#fff" stroke-width="0.5"/>',
   FMI:'<polygon points="6.00,1.00 8.70,1.79 10.55,3.92 10.95,6.71 9.78,9.27 7.41,10.80 4.59,10.80 2.22,9.27 1.05,6.71 1.45,3.92 3.30,1.79" fill="#666" stroke="#fff" stroke-width="0.5"/>',
 };
 
@@ -1681,7 +1683,7 @@ const NET_POLYGONS = {
 
 function stationShape(network, measurementType) {
   network = NET_GROUP_OF[network] || network;
-  if (NET_POLYGONS[network] || network === "MPRC" || network === "COOP") return network;
+  if (NET_POLYGONS[network] || network === "MPRC" || network === "COOP" || network === "USGS") return network;
   if (network === "SNTL") return "circle";
   return measurementType === "manual" ? "MPRC" : "circle";
 }
@@ -1694,6 +1696,15 @@ function traceShape(ctx, shape, x, y, r) {
     for (let i = 0; i < sides; i++) {
       const a = ((rot + (360 * i) / sides) * Math.PI) / 180;
       const px = x + r * Math.cos(a), py = y + r * Math.sin(a);
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+  } else if (shape === "USGS") {
+    // Five-pointed star: outer points at r, inner at 0.45 r, point up.
+    for (let i = 0; i < 10; i++) {
+      const rr = i % 2 ? r * 0.45 : r;
+      const a = ((-90 + 36 * i) * Math.PI) / 180;
+      const px = x + rr * Math.cos(a), py = y + rr * Math.sin(a);
       if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
     }
     ctx.closePath();
