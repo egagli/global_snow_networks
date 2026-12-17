@@ -755,7 +755,7 @@ periodic map overlay, no CSV archive.
 | ASWS daily SWE | Yes — SWDaily.csv (mm) | Yes — WTEQ element |
 | ASWS snow depth | Yes — SD.csv (cm) | SNWD element |
 | ASWS air temperature | Yes — TA.csv (°C, archived) | TAVG (daily) / TOBS (hourly) elements |
-| ASWS precipitation | Yes — PC.csv (mm, running total, archived) | PREC element (running total); PRCPSA / PRCP increments where reported |
+| ASWS precipitation | Yes — PC.csv (mm, running total, archived) | PREC element (running total) |
 | ASWS wind / humidity / pressure | Yes — UD/US/UP/UR/XR.csv (current season) | Not available |
 | MSS surveys (periodic) | Yes — allmss CSV files | Some under MSNT |
 | Survey metadata | Depth, density, snow line | WTEQ only |
