@@ -709,7 +709,7 @@ a full meteorological suite and are `daily_or_better` in
 | `swe_mm` | mm | SWDaily.csv (daily) / SW.csv (hourly) | Yes |
 | `snwd_cm` | cm | SD.csv | Yes |
 | `air_temp_degc` | °C | TA.csv | Yes |
-| `precip_cumul_mm` | mm | PC.csv | Yes |
+| `precip_cumul_mm` | mm | PC.csv | Yes (type `precip_accum`: a running total, so DataBC serves no `precip`) |
 | `baro_press_hpa` | hPa | PA.csv | No (current season only) |
 | `wind_dir_deg` | ° | UD.csv | No |
 | `wind_spd_kmh` | km/h | US.csv | No |
@@ -754,8 +754,8 @@ periodic map overlay, no CSV archive.
 |---|---|---|
 | ASWS daily SWE | Yes — SWDaily.csv (mm) | Yes — WTEQ element |
 | ASWS snow depth | Yes — SD.csv (cm) | SNWD element |
-| ASWS air temperature | Yes — TA.csv (°C, archived) | TOBS element |
-| ASWS precipitation | Yes — PC.csv (mm, archived) | PREC element |
+| ASWS air temperature | Yes — TA.csv (°C, archived) | TAVG (daily) / TOBS (hourly) elements |
+| ASWS precipitation | Yes — PC.csv (mm, running total, archived) | PREC element (running total); PRCPSA / PRCP increments where reported |
 | ASWS wind / humidity / pressure | Yes — UD/US/UP/UR/XR.csv (current season) | Not available |
 | MSS surveys (periodic) | Yes — allmss CSV files | Some under MSNT |
 | Survey metadata | Depth, density, snow line | WTEQ only |

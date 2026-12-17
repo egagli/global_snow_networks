@@ -61,8 +61,30 @@ variable/sensor name (string). Each entry:
 ```
 
 **Type vocabulary:** `swe`, `snwd`, `snowfall`, `temp`, `temp_max`,
-`temp_min`, `precip`, `rh`, `wind_spd`, `wind_gust`, `wind_dir`, `wind_run`,
-`solar`, `baro`, `density`, `snow_line`, `soil_moisture`, `other`.
+`temp_min`, `precip`, `precip_accum`, `rh`, `wind_spd`, `wind_gust`,
+`wind_dir`, `wind_run`, `solar`, `baro`, `density`, `snow_line`,
+`soil_moisture`, `other`.
+
+`precip` is an **amount per interval** (a daily or hourly increment), so
+summing or resampling it is meaningful. `precip_accum` is a **running gauge
+total**: since the start of the water year (AWDB `PREC`), or since the gauge
+was last emptied (CDEC sensor 2 `RAIN`, DataBC ASWS `PC`). The two are never
+the same type. Consumers merge the native variables of one type, first
+non-null winning, so a running total typed `precip` fills every missing
+increment with the season so far: Paradise (`679_WA_SNTL`) WY2021 showed
+2788.92 mm on a single day before easysnowdata split them. A source that
+publishes only a running total (DataBC ASWS) serves `precip_accum` and no
+`precip`.
+
+**One statistic per type, per interval.** The same merge means that the
+native variables a type resolves to must all be the same statistic at the
+requested interval. Otherwise a gap in one is filled from another. `temp` is
+the interval mean where the source has one (AWDB `TAVG`, CDEC 30 `TEMP AV`,
+FMI `tday`) and the reading at sub-daily intervals (AWDB `TOBS`, CDEC 4
+`TEMP`). It is never backed up by an instantaneous reading or by the day's
+extremes, which are `temp_max` / `temp_min`. A client whose type maps to
+different natives at different intervals resolves it per interval. A
+native name asked for explicitly is passed on as given.
 
 `snowfall` is **new snow accumulated over the interval, as a depth of snow**,
 and is deliberately separate from `precip`. They are not the same quantity and
