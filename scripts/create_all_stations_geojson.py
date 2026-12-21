@@ -237,6 +237,19 @@ YUKON_LICENSE_URL = (
     "https://yukon.ca/en/your-government/open-government/"
     "open-government-licence-yukon"
 )
+# AquaCache serves other agencies' data beside Yukon's, and ownership is
+# per measurement (Ghislain de Laplante, AquaCache, 2026-10-27). The Yukon
+# licence and credit cover only Yukon's own; the eight YKEC stations' snow
+# depth is ECCC's, published by ECCC under the Open Government Licence –
+# Canada.
+YUKON_WSS_OWNER = (
+    "Yukon Government Department of Environment, Water Science and Stewardship"
+)
+OGL_CANADA = "Open Government Licence – Canada"
+OGL_CANADA_URL = "https://open.canada.ca/en/open-government-licence-canada"
+YUKON_OWNER_LICENSES: dict[str, tuple[str, str]] = {
+    "Environment and Climate Change Canada": (OGL_CANADA, OGL_CANADA_URL),
+}
 
 # Carried on every Alberta feature: the app states no licence, only a
 # download disclaimer.
@@ -1691,6 +1704,56 @@ def _yukon_data_variables(station: dict) -> list[dict]:
     return dvars
 
 
+def _yukon_snow_owner(station: dict) -> str:
+    """Whose this station's archived (SWE / snow-depth) data are.
+
+    The owner of its snow series, from ``/timeseries``' ``default_owner``,
+    which the client carries on each series. Snow courses have no series;
+    they are the Yukon Snow Survey Network's own, so the Water Science and
+    Stewardship Branch. Several owners are ``"; "``-joined.
+    """
+    owners = sorted(
+        {
+            str(s.get("owner") or "").strip()
+            for s in station.get("series") or []
+            if s.get("type") in ("swe", "snwd")
+        }
+        - {""}
+    )
+    return "; ".join(owners) or YUKON_WSS_OWNER
+
+
+def _yukon_license(owner: str) -> tuple[str | None, str | None, str]:
+    """``(license, license_url, attribution)`` for data owned by *owner*.
+
+    Government of Yukon owners get the Open Government Licence – Yukon;
+    owners in :data:`YUKON_OWNER_LICENSES` their own licence. Anything else
+    gets no licence claim, only the credit, and a warning so it is looked
+    at rather than relicensed by default.
+    """
+    via = "via Yukon Water Data (AquaCache) API v2"
+    owners = owner.split("; ")
+    if all(o.startswith("Yukon Government") for o in owners):
+        return (
+            YUKON_LICENSE,
+            YUKON_LICENSE_URL,
+            (
+                f"{owner}, {via}. Contains information licensed under the "
+                "Open Government Licence – Yukon."
+            ),
+        )
+    if len(owners) == 1 and owner in YUKON_OWNER_LICENSES:
+        name, url = YUKON_OWNER_LICENSES[owner]
+        credit = f"{owner}, {via}. Contains information licensed under the {name}."
+        return name, url, credit
+    logger.warning(
+        "Yukon station data owned by %r: no licence recorded for that owner; "
+        "the feature carries the credit only.",
+        owner,
+    )
+    return None, None, f"{owner}, {via}."
+
+
 def yukon_station_to_feature(station: dict) -> dict:
     """Convert a Yukon AquaCache station dict to a GeoJSON feature."""
     code = station["station_id"]
@@ -1705,6 +1768,9 @@ def yukon_station_to_feature(station: dict) -> dict:
             "no survey rows are published under this code."
         )
         notes = f"{notes} {extra}".strip()
+
+    owner = _yukon_snow_owner(station)
+    license_name, license_url, attribution = _yukon_license(owner)
 
     props: dict[str, Any] = {
         "code": code,
@@ -1735,8 +1801,10 @@ def yukon_station_to_feature(station: dict) -> dict:
         "sub_basin": station.get("sub_basin"),
         "first_survey": station.get("first_survey"),
         "last_survey": station.get("last_survey"),
-        "license": YUKON_LICENSE,
-        "license_url": YUKON_LICENSE_URL,
+        "data_owner": owner,
+        "license": license_name,
+        "license_url": license_url,
+        "attribution": attribution,
         "metadata_fetched_at": date.today().isoformat(),
     }
     props.update(_daily_candidate_props(_yukon_data_variables(station)))
@@ -3183,13 +3251,20 @@ def main() -> None:
                         "https://service.yukon.ca/water-data/api/v2"
                     ),
                     "client": "yukon",
-                    "license": YUKON_LICENSE,
+                    "license": (
+                        f"{YUKON_LICENSE} (Government of Yukon data); "
+                        f"{OGL_CANADA} (ECCC data, the YKEC stations)"
+                    ),
                     "license_url": YUKON_LICENSE_URL,
                     "attribution": (
                         "Government of Yukon, Department of Environment, "
                         "Water Science and Stewardship Branch. Contains "
                         "information licensed under the Open Government "
-                        "Licence – Yukon."
+                        "Licence – Yukon. The YKEC stations' data are "
+                        "Environment and Climate Change Canada's, via Yukon "
+                        "Water Data (AquaCache): credit ECCC for them. Each "
+                        "feature's data_owner, license and attribution say "
+                        "which applies."
                     ),
                     "description": (
                         "All Yukon snow monitoring stations: manual snow "
