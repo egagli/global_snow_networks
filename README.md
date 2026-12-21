@@ -1837,12 +1837,26 @@ Columbia.
 CDEC data is published by CA DWR.
 NVE data is published under the Norwegian Licence for Open Government Data
 (NLOD).
-Yukon snow and water data is published under the
-[Open Government Licence — Yukon](https://yukon.ca/en/your-government/open-government/open-government-licence-yukon).
-Credit it as: "Government of Yukon, Department of Environment, Water Science
-and Stewardship Branch. Contains information licensed under the Open
-Government Licence – Yukon."  Every Yukon feature carries `license` and
-`license_url`.
+Yukon Water Data (AquaCache) serves other agencies' data beside the
+Government of Yukon's own, and ownership is applied per measurement, so the
+credit follows the owner (Ghislain de Laplante, AquaCache's developer,
+2026-10-27). In this archive:
+- **Government of Yukon data**, meaning the `YSS` snow pillows and snow courses, are
+  published under the
+  [Open Government Licence — Yukon](https://yukon.ca/en/your-government/open-government/open-government-licence-yukon).
+  Credit them as: "Government of Yukon, Department of Environment, Water
+  Science and Stewardship Branch. Contains information licensed under the
+  Open Government Licence – Yukon."
+- **The eight `YKEC` stations' snow depth is Environment and Climate Change
+  Canada's**, mirrored into AquaCache. Credit ECCC, via Yukon Water Data
+  (AquaCache), under the
+  [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
+
+Every Yukon feature carries `data_owner` (the owner of its snow series, from
+AquaCache's `/timeseries` `default_owner`), `license`, `license_url` and
+`attribution`, and these say which of the two applies. An owner with no
+licence recorded here gets the credit but no `license`, plus a warning at
+build time.
 **Hydro-Québec data is published under CC BY-NC 4.0: attribution required,
 no commercial use.** Its stations' CSVs in this archive carry the same
 restriction.
@@ -1884,3 +1898,5 @@ Suggested citations for source data:
 
 > Government of Yukon, Department of Environment, Water Science and
 > Stewardship. Yukon Water Data (AquaCache) API. <https://service.yukon.ca/water-data/>
+> (For the `YKEC` stations: Environment and Climate Change Canada, via Yukon
+> Water Data (AquaCache).)
