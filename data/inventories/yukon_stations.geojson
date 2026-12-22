@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": "2026-12-21",
+    "generated": "2026-12-22",
     "source": "Yukon Water Data (AquaCache) API v2 \u2014 https://service.yukon.ca/water-data/api/v2",
     "client": "yukon",
-    "license": "Open Government Licence \u2013 Yukon",
+    "license": "Open Government Licence \u2013 Yukon (Government of Yukon data); Open Government Licence \u2013 Canada (ECCC data, the YKEC stations)",
     "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
-    "attribution": "Government of Yukon, Department of Environment, Water Science and Stewardship Branch. Contains information licensed under the Open Government Licence \u2013 Yukon.",
+    "attribution": "Government of Yukon, Department of Environment, Water Science and Stewardship Branch. Contains information licensed under the Open Government Licence \u2013 Yukon. The YKEC stations' data are Environment and Climate Change Canada's, via Yukon Water Data (AquaCache): credit ECCC for them. Each feature's data_owner, license and attribution say which applies.",
     "description": "All Yukon snow monitoring stations: manual snow courses (YSS, periodic Feb/Mar/Apr/May surveys), automated snow-weather stations with snow-pillow SWE (YSS), and ECCC climate stations with daily snow depth mirrored into AquaCache (YKEC). Only stations with a continuous series appear in all_snow_stations.geojson.",
     "total": 100
   },
@@ -127,14 +127,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -198,7 +200,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -207,8 +209,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -272,7 +276,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -281,8 +285,10 @@
         "sub_basin": "",
         "first_survey": "1980-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -346,7 +352,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -355,8 +361,10 @@
         "sub_basin": "",
         "first_survey": "1994-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -420,7 +428,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -429,8 +437,10 @@
         "sub_basin": "",
         "first_survey": "2000-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -494,7 +504,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -503,8 +513,10 @@
         "sub_basin": "",
         "first_survey": "1978-02-01",
         "last_survey": "1985-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -568,7 +580,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -577,8 +589,10 @@
         "sub_basin": "",
         "first_survey": "1978-02-01",
         "last_survey": "2010-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -642,7 +656,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -651,8 +665,10 @@
         "sub_basin": "",
         "first_survey": "1980-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -716,7 +732,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -725,8 +741,10 @@
         "sub_basin": "",
         "first_survey": "1986-04-01",
         "last_survey": "2010-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -790,7 +808,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -799,8 +817,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -864,7 +884,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -873,8 +893,10 @@
         "sub_basin": "",
         "first_survey": "1980-02-01",
         "last_survey": "1985-03-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -938,7 +960,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -947,8 +969,10 @@
         "sub_basin": "",
         "first_survey": "1977-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1012,7 +1036,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1021,8 +1045,10 @@
         "sub_basin": "",
         "first_survey": "1989-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1086,7 +1112,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1095,8 +1121,10 @@
         "sub_basin": "",
         "first_survey": "1975-02-15",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1160,7 +1188,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1169,8 +1197,10 @@
         "sub_basin": "",
         "first_survey": "1975-02-15",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1234,7 +1264,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1243,8 +1273,10 @@
         "sub_basin": "",
         "first_survey": "1958-05-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1308,7 +1340,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1317,8 +1349,10 @@
         "sub_basin": "",
         "first_survey": "1964-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1382,7 +1416,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1391,8 +1425,10 @@
         "sub_basin": "",
         "first_survey": "1981-02-01",
         "last_survey": "2007-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1456,7 +1492,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1465,8 +1501,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1530,7 +1568,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1539,8 +1577,10 @@
         "sub_basin": "",
         "first_survey": "1981-02-01",
         "last_survey": "1988-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1604,7 +1644,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1613,8 +1653,10 @@
         "sub_basin": "",
         "first_survey": "1981-02-01",
         "last_survey": "1985-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1678,7 +1720,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1687,8 +1729,10 @@
         "sub_basin": "",
         "first_survey": "1965-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1752,7 +1796,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1761,8 +1805,10 @@
         "sub_basin": "",
         "first_survey": "1965-03-01",
         "last_survey": "2024-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1826,7 +1872,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1835,8 +1881,10 @@
         "sub_basin": "",
         "first_survey": "2023-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1900,7 +1948,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1909,8 +1957,10 @@
         "sub_basin": "",
         "first_survey": "1980-02-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -1974,7 +2024,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -1983,8 +2033,10 @@
         "sub_basin": "",
         "first_survey": "1983-02-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2048,7 +2100,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2057,8 +2109,10 @@
         "sub_basin": "",
         "first_survey": "1983-03-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2122,7 +2176,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2131,8 +2185,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2196,7 +2252,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2205,8 +2261,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2270,7 +2328,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2279,8 +2337,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2344,7 +2404,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2353,8 +2413,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "1976-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2418,7 +2480,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2427,8 +2489,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "1989-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2492,7 +2556,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2501,8 +2565,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2566,7 +2632,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2575,8 +2641,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2640,7 +2708,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2649,8 +2717,10 @@
         "sub_basin": "",
         "first_survey": "1995-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2714,7 +2784,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2723,8 +2793,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2788,7 +2860,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2797,8 +2869,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2862,7 +2936,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2871,8 +2945,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -2936,7 +3012,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -2945,8 +3021,10 @@
         "sub_basin": "",
         "first_survey": "2016-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3010,7 +3088,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3019,8 +3097,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3084,7 +3164,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3093,8 +3173,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3158,7 +3240,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3167,8 +3249,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3232,7 +3316,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3241,8 +3325,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "1982-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3306,7 +3392,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3315,8 +3401,10 @@
         "sub_basin": "",
         "first_survey": "1981-02-01",
         "last_survey": "1982-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3380,7 +3468,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3389,8 +3477,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3454,7 +3544,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3463,8 +3553,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3627,14 +3719,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -3698,7 +3792,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3707,8 +3801,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -3893,14 +3989,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -3964,7 +4062,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -3973,8 +4071,10 @@
         "sub_basin": "",
         "first_survey": "1976-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4038,7 +4138,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4047,8 +4147,10 @@
         "sub_basin": "",
         "first_survey": "1976-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4112,7 +4214,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4121,8 +4223,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4186,7 +4290,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4195,8 +4299,10 @@
         "sub_basin": "",
         "first_survey": "1978-02-01",
         "last_survey": "1984-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4260,7 +4366,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4269,8 +4375,10 @@
         "sub_basin": "",
         "first_survey": "1985-02-01",
         "last_survey": "2010-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4334,7 +4442,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4343,8 +4451,10 @@
         "sub_basin": "",
         "first_survey": "1991-03-01",
         "last_survey": "1994-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4408,7 +4518,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4417,8 +4527,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4482,7 +4594,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4491,8 +4603,10 @@
         "sub_basin": "",
         "first_survey": "1988-03-01",
         "last_survey": "2026-04-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4556,7 +4670,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4565,8 +4679,10 @@
         "sub_basin": "",
         "first_survey": "1995-03-01",
         "last_survey": "1999-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4630,7 +4746,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4639,8 +4755,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4704,7 +4822,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4713,8 +4831,10 @@
         "sub_basin": "",
         "first_survey": "1983-02-01",
         "last_survey": "1985-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4778,7 +4898,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4787,8 +4907,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4852,7 +4974,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4861,8 +4983,10 @@
         "sub_basin": "",
         "first_survey": "1978-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -4926,7 +5050,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -4935,8 +5059,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2010-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5000,7 +5126,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5009,8 +5135,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5074,7 +5202,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5083,8 +5211,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5148,7 +5278,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5157,8 +5287,10 @@
         "sub_basin": "",
         "first_survey": "",
         "last_survey": "",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5222,7 +5354,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5231,8 +5363,10 @@
         "sub_basin": "",
         "first_survey": "1968-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5296,7 +5430,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5305,8 +5439,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5370,7 +5506,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5379,8 +5515,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5444,7 +5582,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5453,8 +5591,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5518,7 +5658,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5527,8 +5667,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "1981-02-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5592,7 +5734,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5601,8 +5743,10 @@
         "sub_basin": "",
         "first_survey": "1983-02-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5666,7 +5810,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5675,8 +5819,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5740,7 +5886,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5749,8 +5895,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5814,7 +5962,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5823,8 +5971,10 @@
         "sub_basin": "",
         "first_survey": "1975-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5888,7 +6038,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5897,8 +6047,10 @@
         "sub_basin": "",
         "first_survey": "1967-03-01",
         "last_survey": "2026-04-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -5962,7 +6114,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -5971,8 +6123,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "1984-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6036,7 +6190,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6045,8 +6199,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6187,14 +6343,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -6258,7 +6416,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6267,8 +6425,10 @@
         "sub_basin": "",
         "first_survey": "1983-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6332,7 +6492,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6341,8 +6501,10 @@
         "sub_basin": "",
         "first_survey": "1983-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6406,7 +6568,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6415,8 +6577,10 @@
         "sub_basin": "",
         "first_survey": "1977-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6480,7 +6644,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6489,8 +6653,10 @@
         "sub_basin": "",
         "first_survey": "2025-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6554,7 +6720,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6563,8 +6729,10 @@
         "sub_basin": "",
         "first_survey": "1965-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6628,7 +6796,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6637,8 +6805,10 @@
         "sub_basin": "",
         "first_survey": "1977-02-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6702,7 +6872,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6711,8 +6881,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6776,7 +6948,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6785,8 +6957,10 @@
         "sub_basin": "",
         "first_survey": "1987-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6850,7 +7024,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6859,8 +7033,10 @@
         "sub_basin": "",
         "first_survey": "1975-04-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6924,7 +7100,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -6933,8 +7109,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -6998,7 +7176,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7007,8 +7185,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2022-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7072,7 +7252,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7081,8 +7261,10 @@
         "sub_basin": "",
         "first_survey": "2018-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7146,7 +7328,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7155,8 +7337,10 @@
         "sub_basin": "",
         "first_survey": "1975-04-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7220,7 +7404,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7229,8 +7413,10 @@
         "sub_basin": "",
         "first_survey": "1976-02-01",
         "last_survey": "1985-05-15",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7294,7 +7480,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7303,8 +7489,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7368,7 +7556,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7377,8 +7565,10 @@
         "sub_basin": "",
         "first_survey": "1976-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7442,7 +7632,7 @@
         "daily_provenance": "none",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "SC",
@@ -7451,8 +7641,10 @@
         "sub_basin": "",
         "first_survey": "1986-03-01",
         "last_survey": "2026-05-01",
+        "data_owner": "Yukon Government Department of Environment, Water Science and Stewardship",
         "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon",
+        "attribution": "Yukon Government Department of Environment, Water Science and Stewardship, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Yukon."
       }
     },
     {
@@ -7593,14 +7785,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -7741,14 +7935,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -7900,14 +8096,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     },
     {
@@ -8070,14 +8268,16 @@
         "daily_provenance": "native",
         "day_convention": "mean of day UTC-07:00",
         "possible_duplicates": null,
-        "metadata_fetched_at": "2026-12-21",
+        "metadata_fetched_at": "2026-12-22",
         "upstream_status": null,
         "missing_upstream_since": null,
         "station_type": "ECCC",
         "network_name": "ECCC Meteorology Network",
         "dataset_url": "https://open.yukon.ca/data/water-monitoring-sites",
-        "license": "Open Government Licence \u2013 Yukon",
-        "license_url": "https://yukon.ca/en/your-government/open-government/open-government-licence-yukon"
+        "data_owner": "Environment and Climate Change Canada",
+        "license": "Open Government Licence \u2013 Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "attribution": "Environment and Climate Change Canada, via Yukon Water Data (AquaCache) API v2. Contains information licensed under the Open Government Licence \u2013 Canada."
       }
     }
   ]
